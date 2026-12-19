@@ -1,0 +1,14 @@
+
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://trust-invest.github.io/trustinvest.com/sitemap.xml
